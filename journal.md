@@ -1,4 +1,4 @@
-<img width="4096" height="1323" alt="image" src="https://github.com/user-attachments/assets/c2a5d4ae-fa3f-410e-9f9e-7619187fb0ed" /># Bouncy Bean
+# Bouncy Bean
 
 # Proejct journal
 
@@ -13,6 +13,8 @@ I started by making the layout in [KLE](https://www.keyboard-layout-editor.com/#
 Added color on them to make it look good. 
 
 Added numbers on every key cause the KLE placer plugin of KiCad works based on the legend number of the keycaps. 
+
+<img width="4096" height="1323" alt="image" src="https://github.com/user-attachments/assets/c2a5d4ae-fa3f-410e-9f9e-7619187fb0ed" />
 
 My layout had 44 keys so I added 44 keys in the KiCad schematic. 
 
