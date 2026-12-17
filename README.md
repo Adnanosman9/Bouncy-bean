@@ -87,6 +87,20 @@ Make the switch layer with any transparent element like acrylic or glass cause t
 
 Use transparent switches cause the lights are beloew the switches. 
 
+## Keyboard Bill of Materials
+
+| Type | Product | Reason | Link | Number | Price (in USD) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| MCU | Raspberry Pi Pico | This is the main head | [RoboticsBD](https://store.roboticsbd.com/raspberry-pi/1599-raspberry-pi-pico-robotics-bangladesh.html) | 1 | $7 |
+| Switches | 3 PIN RK 35 PCS BOX SWITCH | Main switch of the keyboard | [Vibe Gaming](https://vibegaming.com.bd/product/royal-kludge-coffee-3-pin-rk-35-pcs-box-switch/) | 2 (one box has 35 switches and I need 65) | $24 |
+| LEDs | SK6812 MINI-E | Light source under the keys | [Daraz](https://www.daraz.com.bd/products/100pcs-sk6812-mini-e-rgb-similar-with-ws2812b-sk6812-3228-pixel-led-chip-individually-addressable-full-color-dc5v-i331770321.html) | 1 packet (open pieces are not available) | $15 |
+| Diodes | 1N4148 SMD - SOD 123 | For column and row connection | [Daraz](https://www.daraz.com.bd/products/100pcs-schottky-diodes-smd-diode-0805-sod-123-1n5819-1n4007-1n4148-sod123-sod-323-1206-1n4148ws-1n5819ws-b5819ws-sod323-i1613397264-s12729157906.html) | 1 | $3 |
+| Capacitors | C0805 | Decoupling capacitor | [Daraz](https://www.daraz.com.bd/products/-i1576941323-s12652482828.html) | 1 packet | $4 |
+| PCB | JLCPCB | To hold the keys | [JLCPCB](https://jlcpcb.com/) | 1 | $44 |
+| Physical parts | Locally printed | Main case | - | Case, Top, and switch layer | $10 (expected) |
+| **Total** | | | | | **$107** |
+
+
 # Tool summery and inspiration
 
 This keyboard is a hobby project inspired by the unique and pretty design of 60% keyboards. 
