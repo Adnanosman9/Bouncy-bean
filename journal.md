@@ -131,5 +131,58 @@ With 0 error the PCB is all done
 
 ---
 
-## 9th December: Journal 4 - The LED
+## 15th December: Journal 4 - The LED
+
+As the PCB was done, it was time to move to the CAD. 
+
+But for CAD for I needed a proper 3d model of the PCB. 
+
+So I started adding 3d models on the switches. 
+
+I added 3d MX style switch on every footprint. 
+
+### Note: In the #d model I have used a normal MX switch with built in LED light on it. I just used it for visualization as it is not a part of 3d printing. Make sure that, U are using a transparent MX switch without any LED on it cause the Light whole is under the switch. 
+
+As I reversed the LED footprint the lights were also reversed so I corrected them too. 
+
+<img width="977" height="455" alt="image" src="https://github.com/user-attachments/assets/810c145d-4025-4832-9c04-db743f8c32f1" />
+
+After correcting the 3d model in KiCad, I exported the 3D model from KiCad. 
+
+In CAD I needed a 3d mdoel of the switch layer and a top layer 
+
+So, I got the sketch of the switch layer from [swillkb](http://builder.swillkb.com/)
+
+Switch layer sketch was done but for the border, I took measurement from the KiCAD PCB. 
+
+After getting all the measurements, I startyed making it in the CAD. 
+
+**Total time spent: 44m**
+
+## 15th December: Journal 5 - The LED
+
+I was making the Enclosure in the CAD and I decided to make sandwitch mount case. 
+
+I made the case sketch and gave it total 5mm wall thickness and 2 inner edge and 3 mm outter edge. 
+
+Then I made the switch layer that will hold the PCB hanging. 
+
+I gave the switch laer 1.5mm thickness. 
+
+<img width="773" height="348" alt="image" src="https://github.com/user-attachments/assets/a55a5ff1-2ec6-4be6-99e3-dbf1e0fb9c5f" />
+
+After completing the switch layer, I completed the case with holes for screws. 
+
+<img width="500" height="354" alt="image" src="https://github.com/user-attachments/assets/a842e254-d265-41b6-a323-614bde554105" />
+
+After Completing the Case, I made the top layyer. The top layer was the easiest part cause as the keyboard has no gap among the keycaps so the top layer was just a border arounf the switches. 
+
+So, I made top layer and made the same holes on it like the Case. 
+
+For now the base part of the 3d modeling was done. 
+
+<img width="787" height="437" alt="image" src="https://github.com/user-attachments/assets/be9dd41f-6468-418f-9f85-6b291d23b7c0" />
+
+
+**Total time spent: 46m**
 
