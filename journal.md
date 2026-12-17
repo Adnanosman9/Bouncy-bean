@@ -186,3 +186,68 @@ For now the base part of the 3d modeling was done.
 
 **Total time spent: 46m**
 
+
+## 15th December: Journal 6 - The Demo
+
+As the building was done so I was focusing on the demo for now. 
+
+To build the visual demo, I started adding keycaps on top of every switch. 
+
+I placed keycaps of different sizes on the keycaps, whichever fit.
+
+<img width="831" height="416" alt="image" src="https://github.com/user-attachments/assets/497e76bd-fd34-4ac2-922c-0bee25d8fa07" />
+
+
+Also tried to add some color to make it look cool. I also asked google for color suggestion but those were some shits. 
+
+After many changes, I made a kinda good looking visual of the keyboard. 
+
+<img width="941" height="508" alt="image" src="https://github.com/user-attachments/assets/ea2934b3-a476-4629-8024-43de24d2ff56" />
+
+I also made a hole on the case and the top layer to connect the wire to the pico usb port. 
+
+**Total time spent: 1h**
+
+
+## 15th December: Journal 7 - The naming
+
+The top empty section on the Top layer was looking a bit off and it was destroying the whole look of the case. 
+
+So, I decided to add something on top, and I added the name on top.
+
+I added the keyboard name and the maker name (I mean myyself) on top section. 
+
+<img width="851" height="399" alt="image" src="https://github.com/user-attachments/assets/3ce8db39-99f5-4630-8f45-e40179fc9ccc" />
+
+Also, I tried to give a little bit touch on the PCB. 
+
+I added somethings as silkscreen for decoration. (It looks cool on black color PCBs)
+
+<img width="962" height="448" alt="image" src="https://github.com/user-attachments/assets/c0d44ca0-148b-4b52-ba08-f6421368aa5b" />
+
+
+So finally, it was time for exporting. 
+
+Before exporting I made some minor changes in the case and then exported all the 3d printable models in f3d and step format. 
+
+Also exported all the files needed for the PCB. 
+
+**Total time spent: 1h 8m**
+
+
+## 17th December: Journal 8 - The End
+
+As the Cad and PCB part was done. It was time to make it's neuron I meant the software. 
+
+I use QMK MSYS for firmware generation. 
+
+I generated the firmware in .uf2 file from QMK MSYS based in my layout. 
+
+I had made a confusion during generation that took a bit long time to generate the firmware. 
+
+<img width="703" height="542" alt="image" src="https://github.com/user-attachments/assets/2bd545a9-9e5c-482d-9dfe-2d25831b771d" />
+
+**Total time spent: 35m**
+
+
+
